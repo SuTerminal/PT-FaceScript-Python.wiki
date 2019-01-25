@@ -1,8 +1,7 @@
 This is Pony town Face Script V0.1
 
-########################################
-#  This may be illegal to use (Use at your own Risk)#
-########################################
+This may be illegal to use (Use at your own Risk)
+
 This is my first script in python. 
 
 Description
