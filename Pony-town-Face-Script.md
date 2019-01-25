@@ -1,4 +1,4 @@
-# This is Pony town Face Script V0.1
+# This is Pony town Face Script V0.1 Alpha
 
 ### This may be illegal to use (Use at your own Risk)
 
