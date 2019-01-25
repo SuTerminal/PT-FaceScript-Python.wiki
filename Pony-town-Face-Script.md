@@ -15,25 +15,25 @@ It should work with only numpad keys but I don't how to do that... You can also 
 
 Hotkeys:
 SET FACE EXPRESSION:
-Numpad + :: set Smile (example oco)
-Numpad -  :: set default (example o-o)
-Numpad Dot  :: set surprised (example o.o)
-Numpad multiplay  :: set mad/confused (example o~o)
-F9  :: set sad (example omo)
-F10 -  :: set default longer (example o_o)
+* Numpad + :: set Smile (example oco)
+* Numpad -  :: set default (example o-o)
+* Numpad Dot  :: set surprised (example o.o)
+* Numpad multiplay  :: set mad/confused (example o~o)
+* F9  :: set sad (example omo)
+* F10 -  :: set default longer (example o_o)
 
 SET EYES AND FACE: (turn off numlock key)
-numlock7/ numlockHome: look left up (example gcg)
-numlock8/ numlockUp: look up (example 9c9)
-numlock9/ numlockPageUp: look right up (example ece)
+* numlock7/ numlockHome: look left up (example gcg)
+* numlock8/ numlockUp: look up (example 9c9)
+* numlock9/ numlockPageUp: look right up (example ece)
 
-numlock4/ numlockLeft: look left (example <c<)
-#numlock5/ numlockClear: DOSENT WORK look at nose (example oco)
-numlock0/ numlockInsert:  look at nose (example oco)
-numlock6/ numlockRight: look righ (example >c>)
+* numlock4/ numlockLeft: look left (example <c<)
+* #numlock5/ numlockClear: DOSENT WORK look at nose (example oco)
+* numlock0/ numlockInsert:  look at nose (example oco)
+* numlock6/ numlockRight: look righ (example >c>)
 
-numlock1/ numEnd: look left up (example dcd)
-numlock2/ numDown: look down (example 6c6)
-numlock3/ numpageDown: look down (example bcb)
+* numlock1/ numEnd: look left up (example dcd)
+* numlock2/ numDown: look down (example 6c6)
+* numlock3/ numpageDown: look down (example bcb)
 
 ESC:: Dobule press ESC to exit script
